@@ -1,24 +1,81 @@
-# 💫 About Me:
-🎓 I’m currently a student: Pursuing my degree (Class of 2027) while building a career in Data Analytics.<br>👯 I’m looking to collaborate on: Open-source data analytics tools or Python-based automation projects.<br>🤝 I’m looking for help with: Mastering complex DAX queries in Power BI and optimizing real-time data pipelines for web applications.<br>🌱 I’m currently learning: Advanced machine learning integration with Flask and refining my data storytelling skills.<br>💬 Ask me about: Python development, Web Scraping, Cryptocurrency data tracking, and creating interactive Dashboards.<br>⚡ Fun fact: I find my best ideas while spending time on my farm—it’s where my logic meets nature.
+# Hi, I'm Raghav Ahir 👋
 
+### Data Analyst · Business Analyst · Python & Solar EPC Analytics Automation
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1DFhGDGV1M/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/raghav_yaduvanshi__19?igsh=MThpMTZvdXhrYWVpaA==) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/raghav-ahir-117b8b357?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/u/raghav_a19/s/g7hGVzG980) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:raghavahir371@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rahir19&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=rahir19&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rahir19&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=rahir19&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🎓 Pursuing my degree (**Class of 2027**) while building practical, business-focused solutions in **Data Analytics, Business Intelligence, Procurement Analytics, and Python Automation**.  
+☀️ **Domain Exposure:** Solar EPC Procurement & O&M Analytics *(interned at Prozeal Green Energy)*.  
+🔭 **Looking to collaborate on:** Open-source analytics tools, Excel/MIS automation scripts, and BI dashboards.  
+🌱 **Currently sharpening:** Advanced DAX in Power BI, SQL optimization, and data storytelling.  
+⚡ **Fun fact:** I find my best ideas while spending time on my farm—it's where my logic meets nature.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=rahir19&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghav-ahir-117b8b357?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raghavahir371@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/raghav_yaduvanshi__19?igsh=MThpMTZvdXhrYWVpaA==)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/share/1DFhGDGV1M/)
+[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white)](https://www.reddit.com/u/raghav_a19/s/g7hGVzG980)
+
+---
+
+## 🚀 Featured Portfolio Projects
+
+### ☀️ Solar EPC & Procurement Automation
+| Project | Stack | Business Impact & Highlights |
+| :--- | :--- | :--- |
+| **[solar-epc-procurement-analytics](https://github.com/rahir19/solar-epc-procurement-analytics)** | `Python` `SQLite` `openpyxl` `Seaborn` | ABC BoM spend Pareto (3,400 POs, INR 929 Cr synthetic dataset), weighted vendor scorecard (OTD/Quality/Price), PPV tracking & **automated 4-sheet Excel MIS report** |
+| **[solar-generation-automation-pipeline](https://github.com/rahir19/solar-generation-automation-pipeline)** | `Python` `Pandas` `openpyxl` `Automation` | One-command solar monitoring pipeline: DQ gate (26/26 anomalies cleaned), PR% & CUF% KPIs, chronic inverter drift detection, **Excel O&M tracker & HTML executive digest** |
+
+### 📊 Core Data & Business Analytics
+| Project | Stack | Business Impact & Highlights |
+| :--- | :--- | :--- |
+| **[ecommerce-sales-rfm-analytics](https://github.com/rahir19/ecommerce-sales-rfm-analytics)** | `Python` `SQLite SQL` `Pandas` `Seaborn` | 14,532 orders, cohort retention heatmap, COD vs. UPI return leakage (15.7% vs. 6.4%), and RFM segmentation (Champions = 47.2% revenue) |
+| **[customer-churn-business-impact](https://github.com/rahir19/customer-churn-business-impact)** | `Python` `SciPy` `Scikit-Learn` | Chi-square/t-tests, Logistic Regression (`ROC-AUC 0.855`) vs. Random Forest, cumulative lift & retention campaign ROI simulation (`113.7%` optimal ROI) |
+| **[checkout-funnel-ab-testing](https://github.com/rahir19/checkout-funnel-ab-testing)** | `Python` `SciPy` `A/B Testing` | 42,000-session One-Tap UPI experiment: SRM check, two-proportion z-tests (+6.96 pp lift, +16.5% rel), guardrails & launch decision memo |
+
+### 📈 Business Intelligence Dashboards (Power BI)
+| Project | Stack | Focus |
+| :--- | :--- | :--- |
+| **[HR-Analytics](https://github.com/rahir19/HR-Analytics)** | `Power BI` `DAX` | Interactive HR attrition & workforce analytics dashboard (`.pbix`) |
+| **[UPI-DashBoard](https://github.com/rahir19/UPI-DashBoard)** | `Power BI` `DAX` | Interactive UPI digital payments dashboard (`.pbix`) |
+
+*(All Python/SQL project repositories use reproducible synthetic datasets with fixed random seeds—no confidential company data is included.)*
+
+---
+
+## 💻 Tech Stack
+
+**Analytics & Data:**  
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![SQL](https://img.shields.io/badge/MySQL_%2F_SQLite-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+
+**BI, Visualization & Automation:**  
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel_&_openpyxl-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+
+**Cloud & Tools:**  
+![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
+![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+![Raghav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=rahir19&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rahir19&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=rahir19&theme=dark&hide_border=false)
+
+---
+[![Profile Views](https://visitcount.itsvg.in/api?id=rahir19&icon=0&color=0)](https://visitcount.itsvg.in)
