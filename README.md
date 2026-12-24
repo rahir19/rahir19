@@ -104,6 +104,16 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/rahir19/powerbi-solar-p2p-vendor-dashboard"><b>powerbi-solar-p2p-vendor-dashboard</b></a></td>
+      <td><code>Power BI</code> <code>M</code> <code>DAX</code></td>
+      <td>Solar EPC P2P &amp; Vendor Performance kit: Star Schema, JSON theme, DAX &amp; 16:9 blueprints</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/rahir19/powerbi-sales-executive-dashboard"><b>powerbi-sales-executive-dashboard</b></a></td>
+      <td><code>Power BI</code> <code>M</code> <code>DAX</code></td>
+      <td>Retail &amp; E-Commerce Executive Sales kit: YoY/YTD/RANKX DAX, JSON theme &amp; 16:9 blueprints</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/rahir19/HR-Analytics"><b>HR-Analytics</b></a></td>
       <td><code>Power BI</code> <code>DAX</code></td>
       <td>Interactive HR attrition &amp; workforce analytics dashboard (<code>.pbix</code>)</td>
