@@ -104,6 +104,11 @@
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://github.com/rahir19/powerbi-healthcare-analytics"><b>powerbi-healthcare-analytics</b></a></td>
+      <td><code>Power BI</code> <code>PBIR</code> <code>DAX</code></td>
+      <td>6-page Healthcare dashboard (<code>.pbix</code>): Overview, Conditions, Billing, Doctors, Time Bookmarks &amp; Drill-through</td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/rahir19/powerbi-solar-p2p-vendor-dashboard"><b>powerbi-solar-p2p-vendor-dashboard</b></a></td>
       <td><code>Power BI</code> <code>M</code> <code>DAX</code></td>
       <td>Solar EPC P2P &amp; Vendor Performance kit: Star Schema, JSON theme, DAX &amp; 16:9 blueprints</td>
