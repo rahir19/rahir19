@@ -22,11 +22,13 @@
 
 ## 🚀 Featured Portfolio Projects
 
-### ☀️ Solar EPC & Procurement Automation
+### ☀️ Solar EPC, SAP B1 & Procurement Automation
 | Project | Stack | Business Impact & Highlights |
 | :--- | :--- | :--- |
+| **[sap-b1-p2p-procurement-analytics](https://github.com/rahir19/sap-b1-p2p-procurement-analytics)** | `SAP B1 SQL` `Power BI` `Python` `SQLite` | End-to-end **SAP HANA SQL** P2P query library (`OPOR -> OPDN -> OPCH -> OVPM`, `ODPO`, `ORPC`, `OOAT`), **Power BI Star Schema & DAX guide**, BOQ-to-Payment cycle analytics & unit-price benchmark |
 | **[solar-epc-procurement-analytics](https://github.com/rahir19/solar-epc-procurement-analytics)** | `Python` `SQLite` `openpyxl` `Seaborn` | ABC BoM spend Pareto (3,400 POs, INR 929 Cr synthetic dataset), weighted vendor scorecard (OTD/Quality/Price), PPV tracking & **automated 4-sheet Excel MIS report** |
 | **[solar-generation-automation-pipeline](https://github.com/rahir19/solar-generation-automation-pipeline)** | `Python` `Pandas` `openpyxl` `Automation` | One-command solar monitoring pipeline: DQ gate (26/26 anomalies cleaned), PR% & CUF% KPIs, chronic inverter drift detection, **Excel O&M tracker & HTML executive digest** |
+| **[solar-hse-safety-analytics](https://github.com/rahir19/solar-hse-safety-analytics)** | `Python` `openpyxl` `HSE KPIs` | Solar construction safety compliance: Leading vs. Lagging KPIs, Mock Drills, Trainings, **UA/UC/Near-Miss** closure rate (`88.1%`) & formatted Excel tracker |
 
 ### 📊 Core Data & Business Analytics
 | Project | Stack | Business Impact & Highlights |
